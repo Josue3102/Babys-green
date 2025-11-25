@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campañas | Babys Green S.A.</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e2e9ed, #61d2f1);
+      color: #2b386e;
+      overflow-x: hidden;
+    }
+
+    /* NAVBAR (idéntico al de la página principal) */
+    .navbar {
+      background: linear-gradient(to right, #0b8457, #0d6efd);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      font-size: 1.1rem;
+    }
+
+    .navbar-brand img {
+      border-radius: 6px;
+      background: #fff;
+      padding: 2px;
+    }
+
+    .btn-group .btn {
+      border: none;
+      background-color: #f8f9fa33;
+      color: #fff;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn-group .btn:hover {
+      background-color: #ffffff55;
+      color: #0d6efd;
+    }
+
+    /* Carrusel */
+    .carousel {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      margin: 2rem auto;
+      overflow: hidden;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .carousel img {
+      width: 100%;
+      display: none;
+      border-radius: 25px;
+    }
+
+    .carousel img.active {
+      display: block;
+      animation: fade 1s ease-in-out;
+    }
+
+    .carousel button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(67, 81, 160, 0.8);
+      border: none;
+      color: white;
+      font-size: 2rem;
+      padding: 0.5rem 1rem;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .carousel button:hover {
+      background-color: #1b2a5e;
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    /* Campañas */
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .campaigns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      transition: 0.4s;
+      animation: fadeInUp 1s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: #161e6f;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #16167b;
+    }
+
+    .slogan {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-top: 3rem;
+      color: #2e2f7d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #20216b;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR (copiado de la principal) -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="https://cdn-icons-png.flaticon.com/512/728/728093.png" alt="Logo Babys Green" width="35" height="35" class="me-2">
+        Babys Green S.A | ODS 13
+      </a>
+      <div class="btn-group ms-auto">
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <section>
+    <h2>💡 Campañas de Conciencia Ambiental</h2>
+
+    <!-- Carrusel -->
+    <div class="carousel">
+      <img src="https://images.unsplash.com/photo-1508873696983-2dfd5898f08b?auto=format&fit=crop&w=900&q=60" class="active">
+      <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=60">
+
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+
+    <div class="campaigns">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521790361543-f645cf042ec4?auto=format&fit=crop&w=800&q=60">
+        <h3>#EcoFuturo</h3>
+        <p>Promovemos el uso de plástico biodegradable para proteger el planeta.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=60">
+        <h3>#EducaciónVerde</h3>
+        <p>Talleres escolares para enseñar el impacto positivo del bioplástico.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://blog.fundacionjuanxxiii.org/hubfs/22marzo_7%20ventajas%20empresariales%20de%20participar%20en%20una%20campa%C3%B1a%20de%20reforestaci%C3%B3n.jpg">
+        <h3>#ReverdeceTuCiudad</h3>
+        <p>Por cada 100 productos vendidos, plantamos un árbol 🌳.</p>
+      </div>
+    </div>
+
+    <p class="slogan">🌱 “Con Baby’s Green S.A., el futuro del planeta está en buenas manos.” 🌎</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Baby’s Green S.A. | Unidos por un mundo sin plástico contaminante 💚
+  </footer>
+
+  <script>
+    const images = document.querySelectorAll('.carousel img');
+    let index = 0;
+
+    document.querySelector('.next').addEventListener('click', () => {
+      images[index].classList.remove('active');
+      index = (index + 1) % images.length;
+      images[index].classList.add('active');
+    });
+
+    document.querySelector('.prev').addEventListener('click', () => {
+      images[index].classList.remove('active');
+      index = (index - 1 + images.length) % images.length;
+      images[index].classList.add('active');
+    });
+
+    // Auto
+    setInterval(() => {
+      images[index].classList.remove('active');
+      index = (index + 1) % images.length;
+      images[index].classList.add('active');
+    }, 5000);
+  </script>
+
+</body>
+</html>
